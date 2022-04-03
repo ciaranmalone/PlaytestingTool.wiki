@@ -1,8 +1,8 @@
 ## Progression Tracker Data:
 
 Tracks Events during the game with 
-- Event Name: custom name of the event.
-- time stamp: When the event occurred 
+- Event Name: custom name of the progress event.
+- timestamp: When the event occurred 
 - location: _(optional)_ vector3 position of where the event took place. 
 - value _(optional)_ custom value for the event.
 
@@ -33,3 +33,42 @@ Tracks Events during the game with
     ],
 }
 ```
+
+***
+## Calling Progression Tracker
+
+as all games are different 
+
+Example Script
+
+```c#
+I WILL PUT AN EXAMPLE SCRIPT HERE
+```
+
+Progression Event
+
+### ProgressionTrigger
+
+example:
+```c#
+ProgressionEvent.ProgressionTrigger("PlayerReachedBox", 12);
+```
+
+params:
+- EventName: custom name of the progress event.
+- value: _(optional)_ value corresponding to the progression event
+
+### ProgressionTrggerWithPosition
+
+example: 
+```c#
+ProgressionEvent.ProgressionTriggerWithPosition("PlayerReachedBox", transform.position, 2);
+```
+
+params:
+- EventName: custom name of the progress event.
+- position: vector3 position of where the event took place.
+- value: _(optional)_ value corresponding to the progression event
+
+ 
+
