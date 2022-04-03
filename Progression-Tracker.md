@@ -5,7 +5,7 @@
 - location: _(optional field)_ vector3 position of where the event took place. 
 - value _(optional field)_ custom value for the event.
 
-### Data Generated:
+### Progression Data Generated
 ```JSON 
 {
     "_id": "61f95c42d59d1495dec7af3f",
