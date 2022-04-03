@@ -75,11 +75,12 @@ public class ProgressionTriggerOnTrigger : MonoBehaviour
         }
     }
 }
+```
 
 ### ProgressionTrigger
 generates progression event data.
 
-```
+
 example:
 ```c#
 ProgressionEvent.ProgressionTrigger("PlayerReachedBox", 12);
