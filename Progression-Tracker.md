@@ -42,7 +42,39 @@ as all games are different
 Example Script
 
 ```c#
-I WILL PUT AN EXAMPLE SCRIPT HERE
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using PlaytestingTool; // <- import Playtesting namespace
+
+/// <summary>
+/// Trigger progression event with on collision
+/// </summary>
+public class ProgressionTriggerOnTrigger : MonoBehaviour
+{
+    [Tooltip("tag of the object you want to trigger the trigger")]
+    [SerializeField] string collisionTag;
+
+    [Tooltip("custom name of the progress event")]
+    [SerializeField] string EventName;
+
+    [Tooltip("value corresponding to the progression event")]
+    [SerializeField] float value;
+
+    [Tooltip("destroy this component when collided")]
+    [SerializeField] bool deleteOnCollide;
+
+    void OntriggerEnter(Collider other)
+    {
+        if (other.CompareTag(collisionTag)){
+            ProgressionEvent.ProgressionTriggerWithPosition(EventName, transform.position, value);
+
+            if (deleteOnCollide)
+                Destroy(GetComponent<ProgressionTriggerOnTrigger>());
+        }
+    }
+}
+
 ```
 
 Progression Event
