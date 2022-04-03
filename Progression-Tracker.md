@@ -1,4 +1,4 @@
-# Progression Tracker
+## Progression Tracker Data:
 
 Tracks Events during the game with 
 - Event Name: custom name of the event.
