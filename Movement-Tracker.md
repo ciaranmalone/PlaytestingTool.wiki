@@ -22,13 +22,12 @@ Movement Tracker can go onto multiple game objects.
   ...etc
   ]
 }
+```
+#### Component:
+![image](https://user-images.githubusercontent.com/11542929/161430115-c36d37b8-7f3f-45d6-9928-e9ec53f77591.png)
 
-Component:
-
-image
-
-    Step Count.
-        how often is the position tracked (0.1 = 0.1second).
-    Track this Gameobject.
-        if true the component will track this specific component.
-        if false a field will display to add the object you wish to track.
+- Step Count.
+  - how often is the position tracked (0.1 = 0.1second).
+- Track this Gameobject.
+  - if **true** the component will track this specific component.
+  - if **false** a field will display to add the object you wish to track.
