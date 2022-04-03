@@ -37,5 +37,8 @@ To collect data you will need to introduce:
 
 - Now when you play the game Data will be collected, When you stop it will be saved locally to the specified folder.
 
+## 4️⃣ Visualising Data
+
+
 
 #### Setting Path for Session Data
