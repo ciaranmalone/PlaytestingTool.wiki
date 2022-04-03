@@ -1,8 +1,11 @@
 The Playtesting tool menu allows customisation for the entire tool. It can be opened from the taskbar
- `Tools > Playtesting Tool > Tools Setting`
+ `Tools > Playtesting Tool > Tools Setting`. Settings are saved as a JSON file at `Assets/Settings/settingsData.json`.
+
 ![image](https://user-images.githubusercontent.com/11542929/161441871-3d604c1d-7e5a-402e-b536-2e8138f067d4.png)
 
 ### Tool settings Descriptions
+
+![Unity_v96S9reHJs](https://user-images.githubusercontent.com/11542929/161441862-7cf86760-8ba4-4df0-9067-f99936906bda.png)
 
 - Enable Local Saving:
   - When enables the generated data will be saved locally in the specified folder.
@@ -31,8 +34,3 @@ The Playtesting tool menu allows customisation for the entire tool. It can be op
   - Settings settings are saved as a JSON file at `Assets/Settings/settingsData.json`
 - Load Settings 
   - load settings from `Assets/Settings/settingsData.json`
-
-
-
-
-![Unity_v96S9reHJs](https://user-images.githubusercontent.com/11542929/161441862-7cf86760-8ba4-4df0-9067-f99936906bda.png)
