@@ -19,43 +19,8 @@ The tracker components are used for tracking specific pieces of data the develop
 
 <img src="https://user-images.githubusercontent.com/11542929/160643513-1c3fcd74-b76a-4d10-a992-0e849ca18f92.gif" alt="Tracker Components Tutorial" width="300"/>
 
-### Movement Tracker
+## Trackers:
 
-- Add this to the gameobject you want to track in 3D space.
+- ### [Movement Tracker](https://github.com/ciaranmalone/PlaytestingTool/wiki/Movement-Tracker)
+- ### [Progression Tracker](https://github.com/ciaranmalone/PlaytestingTool/wiki/Progression-Tracker)
 
-It will track the player's position and timestamp at every specified time interval. The player's position will be tracked every x seconds if they have moved. Data will not be collected if the player has not moved. 
-
-Movement Tracker can go onto multiple gameobjects.
-
-What it generates:
-
-```JSON
-{
-    "_id": "61fbf210c8cd3d6a7af94c72",
-    "SceneName": "SampleScene",
-    "UniqueID": "8c552074",
-    "objectName": "FPSController0",
-    "sessionName": "8c552074-09f3-4819-b97f-3964212c28a8",
-    "trackedPositions": [
-        {
-            "trackedPosition": {
-                "x": 10.25,
-                "y": 1.2825398445129395,
-                "z": 45.25
-            },
-            "timeStamp": 2.5558483600616455
-        },
-  ...etc
-  ]
-}
-```
-#### Component:
-![image](https://user-images.githubusercontent.com/11542929/161430115-c36d37b8-7f3f-45d6-9928-e9ec53f77591.png)
-
-- Step Count.
-  - how often is the position tracked (0.1 = 0.1second).
-- Track this Gameobject.
-  - if **true** the component will track this specific component.
-  - if **false** a field will display to add the object you wish to track.
-
-#### Progression Tracker 
