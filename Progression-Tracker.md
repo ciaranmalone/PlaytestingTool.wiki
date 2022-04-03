@@ -1,6 +1,4 @@
-## Progression Tracker Data:
-
-Progression Events is built to track noteworthy events during the game. Example: The player levels up, the player Collects an item, the player starts a battle, and the player completes a challenge.
+**Progression Tracker** is built to track noteworthy events during the game. Example: The player levels up, the player Collects an item, the player starts a battle, and the player completes a challenge.
 
 - Event Name: custom name of the progress event.
 - timestamp: When the event occurred 
