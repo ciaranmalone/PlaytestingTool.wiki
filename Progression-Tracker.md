@@ -1,10 +1,11 @@
 ## Progression Tracker Data:
 
-Tracks Events during the game with 
+Progression Events is built to track noteworthy events during the game. Example: The player levels up, the player Collects an item, the player starts a battle, and the player completes a challenge.
+
 - Event Name: custom name of the progress event.
 - timestamp: When the event occurred 
-- location: _(optional)_ vector3 position of where the event took place. 
-- value _(optional)_ custom value for the event.
+- location: _(optional field)_ vector3 position of where the event took place. 
+- value _(optional field)_ custom value for the event.
 
 ### Data Generated:
 ```JSON 
@@ -37,7 +38,7 @@ Tracks Events during the game with
 ***
 ## Calling Progression Tracker
 
-as all games are different 
+As all games are different It is not possible to predict what each developer would want to track in their games. So the developer can call `ProgressionEvent.ProgressionTrigger` to create a progression event within their codebase. The tool comes with example components:
 
 Example Script
 
@@ -75,12 +76,10 @@ public class ProgressionTriggerOnTrigger : MonoBehaviour
     }
 }
 
-```
-
-Progression Event
-
 ### ProgressionTrigger
+generates progression event data.
 
+```
 example:
 ```c#
 ProgressionEvent.ProgressionTrigger("PlayerReachedBox", 12);
@@ -88,9 +87,10 @@ ProgressionEvent.ProgressionTrigger("PlayerReachedBox", 12);
 
 params:
 - EventName: custom name of the progress event.
-- value: _(optional)_ value corresponding to the progression event
+- value: _(optional field)_ value corresponding to the progression event
 
 ### ProgressionTrggerWithPosition
+generates progression event data with position.
 
 example: 
 ```c#
@@ -100,7 +100,7 @@ ProgressionEvent.ProgressionTriggerWithPosition("PlayerReachedBox", transform.po
 params:
 - EventName: custom name of the progress event.
 - position: vector3 position of where the event took place.
-- value: _(optional)_ value corresponding to the progression event
+- value: _(optional field)_ value corresponding to the progression event
 
  
 
