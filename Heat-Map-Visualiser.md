@@ -41,6 +41,8 @@ The window is located from the taskbar `Tools > Playtesting Tool > Visualisers >
 #### Session Position Data Points:
 These draw the exact points of the position data selected
 
+![Unity_iwgSxtltl3](https://user-images.githubusercontent.com/11542929/162741801-04935b07-310c-480c-bff1-291b61cf113b.gif)
+
 - icon size:
   - size of the point drawn on screen
 
