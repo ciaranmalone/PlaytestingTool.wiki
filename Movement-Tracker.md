@@ -31,3 +31,5 @@ Movement Tracker can go onto multiple game objects.
 - Track this Gameobject.
   - if **true** the component will track this specific component.
   - if **false** a field will display to add the object you wish to track.
+
+If you wish to track your player across multiple scenes, it is possible by adding the component to the prefab.
