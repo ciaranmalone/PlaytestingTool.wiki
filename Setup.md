@@ -1,4 +1,4 @@
-Here I will go through the minimum steps for setup.
+Step by step guide for first-time use.
 
 ## 1️⃣ Install the package via the Unity package manager.
 
