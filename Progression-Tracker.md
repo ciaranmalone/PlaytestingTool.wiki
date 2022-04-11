@@ -3,7 +3,7 @@
 - Event Name: custom name of the progress event.
 - timestamp: When the event occurred 
 - location: _(optional field)_ vector3 position of where the event took place. 
-- value _(optional field)_ custom value for the event.
+- value: _(optional field)_ custom value for the event.
 
 ### Progression Data Generated
 ```JSON 
