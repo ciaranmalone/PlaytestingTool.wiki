@@ -47,4 +47,9 @@ These draw the exact points of the position data selected
   - Size of the 3D point drawn on the scene.
 
 
+### Resolution Choices
+
+- Drawing the heatmap can be intensive and take the time we recommend starting at 20*20*20 and going no further than 50*50*50 for 3D games.
+- For 2D games set the Z-axis to 0.
+- for Topdown views set the Y-axis to 0.
 
