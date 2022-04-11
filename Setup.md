@@ -37,8 +37,16 @@ To collect data you will need to introduce:
 
 - Now when you play the game Data will be collected, When you stop it will be saved locally to the specified folder.
 
+-- Image here
+
 ## 4️⃣ Visualising Data
 
+Open the Path Visualiser located from the taskbar `Tools > Playtesting Tool > Visualisers > Path Visualiser`
+
+- In the Path Visualiser Window, you will be able to select the generated data. When selected it will display the path during the scene you played. 
+- The timeline updates the position of each object along its drawn timeline.
+
+<img src="https://user-images.githubusercontent.com/11542929/162629811-6ccb3298-6e27-408b-b626-b80eb4538c6a.gif" alt="Tracker Mananger Tutorial" width="600"/>
 
 
 #### Setting Path for Session Data
