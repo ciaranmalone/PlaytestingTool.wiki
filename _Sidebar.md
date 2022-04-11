@@ -1,6 +1,8 @@
+- [**Home**](https://github.com/ciaranmalone/PlaytestingTool/wiki)
+
 - [**Startup Page**](https://github.com/ciaranmalone/PlaytestingTool/wiki/Setup)
 
-- [Tracker Manager and Tracker Components](https://github.com/ciaranmalone/PlaytestingTool/wiki/Tracker-Mananager-and-Tracker-Components)
+- [Tracker Manager and Tracker Components](https://github.com/ciaranmalone/PlaytestingTool/wiki/Tracker-Manager-and-Tracker-Components)
   - [Movement Tracker](https://github.com/ciaranmalone/PlaytestingTool/wiki/Movement-Tracker)
   - [Progression Tracker](https://github.com/ciaranmalone/PlaytestingTool/wiki/Progression-Tracker)
 
