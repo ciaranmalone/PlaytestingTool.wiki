@@ -36,7 +36,7 @@
 ***
 ## Calling Progression Tracker
 
-As all games are different It is not possible to predict what each developer would want to track in their games. So the developer can call `ProgressionEvent.ProgressionTrigger` to create a progression event within their codebase. The tool comes with example components:
+As all games are different it is not possible to predict what each developer would want to track in their games. So the developer can call `ProgressionEvent.ProgressionTrigger` to create a progression event within their codebase. The tool comes with example components:
 
 Example Script
 
