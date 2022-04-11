@@ -30,14 +30,12 @@ To collect data you will need to introduce:
 ## 3️⃣ Storing Data
 
 - The tool offers saving Session Data locally or remotely. In this example, we will set it to save locally. 
-- Set the local saving path in the Playtesting tools settings Window. 
+- Set the local saving path in the Playtesting Tools Settings Window. 
 
 ![image](https://user-images.githubusercontent.com/11542929/161445206-1f88cfd5-b9fd-4e91-a31d-17b8fc4a49bc.png)
 ![image](https://user-images.githubusercontent.com/11542929/161445257-1abd6d2d-dd67-4864-a443-1e4abb73862c.png)
 
-- Now when you play the game Data will be collected, When you stop it will be saved locally to the specified folder.
-
--- Image here
+- Now when you play the game data will be tracked, When you stop it will be saved locally to the specified folder.
 
 ## 4️⃣ Visualising Data
 
@@ -47,6 +45,3 @@ Open the Path Visualiser located from the taskbar `Tools > Playtesting Tool > Vi
 - The timeline updates the position of each object along its drawn timeline.
 
 <img src="https://user-images.githubusercontent.com/11542929/162629811-6ccb3298-6e27-408b-b626-b80eb4538c6a.gif" alt="Tracker Mananger Tutorial" width="600"/>
-
-
-#### Setting Path for Session Data
