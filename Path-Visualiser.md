@@ -1,9 +1,11 @@
-From the collected Position Data The tool can draw the path the object took through the play session.
-
 ![Unity_iQERaHpW1f](https://user-images.githubusercontent.com/11542929/162629811-6ccb3298-6e27-408b-b626-b80eb4538c6a.gif)
 
+From the collected Position Data The tool can draw the path the object took through the play session.
+
+The window is located from the taskbar `Tools > Playtesting Tool > Visualisers > Path Visualiser`
+
 ---
-### Controls Detail:
+### Controls Descriptions:
 - Choose Session Data:
   - A list of session data folders with tracked position data in them. Select the data you wish to visualise.
 - TimeLine:
