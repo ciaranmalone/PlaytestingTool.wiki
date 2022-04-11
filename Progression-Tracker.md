@@ -102,4 +102,5 @@ params:
 - value: _(optional field)_ value corresponding to the progression event
 
  
+**It is recommended that you create a new component to call ProgressionEvents. So that it would be easier to remove features of the tool for release**
 
