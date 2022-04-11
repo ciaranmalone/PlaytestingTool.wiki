@@ -21,6 +21,7 @@ The window is located from the taskbar `Tools > Playtesting Tool > Visualisers >
 ![image](https://user-images.githubusercontent.com/11542929/162630985-a7b84b64-e121-4ac7-8cc3-854ee839c1d5.png)
 ### Draw Areas:
 This is for drawing cuboid areas in the scene.
-- you can as many areas as needed giving them customs; `Names` and `colours`.
+- you can create as many areas as needed giving them customs; 
+  - `Names` and `colours`.
 - With areas declared You can then check what objects are within these bounds or not by pressing the Check Bounds button. 
 - Bound info is given at the end of the window. 
