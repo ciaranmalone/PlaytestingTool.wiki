@@ -20,7 +20,7 @@ To collect data you will need to introduce:
 <img src="https://user-images.githubusercontent.com/11542929/160632185-c1f8933b-a3a3-4e8a-8d7a-49f7c7417574.gif" alt="Tracker Mananger Tutorial" width="600"/>
 
 #### Tracker Components
-- tracker component needs to be either put on the gameobject it tracking or pointed to the object it is being tracked.
+- tracker component needs to be either put on the gameobject it's tracking or pointed to the object it is being tracked.
 - In this example, we are using the movement tracker. Add the component to the gameobject you with to track movement on.
 <img src="https://user-images.githubusercontent.com/11542929/160643513-1c3fcd74-b76a-4d10-a992-0e849ca18f92.gif" alt="Tracker Components Tutorial" width="300"/>
 
