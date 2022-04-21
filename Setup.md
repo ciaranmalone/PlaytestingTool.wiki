@@ -4,9 +4,13 @@ Step by step guide for first-time use.
 
 - In the package Manager window press the + plus button, and it will bring up a dropdown. Selected Add package from git URL.
 - Paste the git URL in the input field provided.
+- make sure you have `.git` at the end of the URL. 
 - Press the Add button.
-
+- It should install on your project now. 
 ![Unity_T6KVcVWNPK](https://user-images.githubusercontent.com/11542929/160628985-aa45ca14-2b77-42d3-abae-2d56643fd9d5.gif)
+
+
+- **If your Unity version does not support adding packages via git URL you can download the project from Github and manually add the project to your Package folder.**
 
 ## 2️⃣Tracking Data
 
@@ -23,6 +27,8 @@ To collect data you will need to introduce:
 - tracker component needs to be either put on the gameobject it's tracking or pointed to the object it is being tracked.
 - In this example, we are using the movement tracker. Add the component to the gameobject you with to track movement on.
 <img src="https://user-images.githubusercontent.com/11542929/160643513-1c3fcd74-b76a-4d10-a992-0e849ca18f92.gif" alt="Tracker Components Tutorial" width="300"/>
+
+## 2️⃣.5️⃣ Generating Data 
 
 - When the game starts it will track begin to track the player's movement.
 - When the game Stops the data will be saved.
@@ -45,3 +51,6 @@ Open the Path Visualiser located from the taskbar `Tools > Playtesting Tool > Vi
 - The timeline updates the position of each object along its drawn timeline.
 
 <img src="https://user-images.githubusercontent.com/11542929/162629811-6ccb3298-6e27-408b-b626-b80eb4538c6a.gif" alt="Tracker Mananger Tutorial" width="600"/>
+
+## Read more on the tool here: 
+- [Wiki Home Page](https://github.com/ciaranmalone/PlaytestingTool/wiki)
